@@ -1,23 +1,23 @@
 {
   "network": "Sepolia",
-  "updatedAt": "2026-12-30T08:03:14.981Z",
-  "lastRunAt": "2026-12-30T08:03:14.965Z",
-  "runs": 38,
-  "mints": 114,
-  "firstBlockHits": 109,
-  "firstBlockRate": 95.6,
+  "updatedAt": "2027-01-01T08:03:14.761Z",
+  "lastRunAt": "2027-01-01T08:03:14.747Z",
+  "runs": 39,
+  "mints": 117,
+  "firstBlockHits": 112,
+  "firstBlockRate": 95.7,
   "last30Days": {
-    "mints": 90,
-    "firstBlockRate": 94.4,
+    "mints": 84,
+    "firstBlockRate": 94,
     "medianPositionPct": 45
   },
   "timed": {
-    "mints": 76,
+    "mints": 78,
     "firstBlockRate": 98.7
   },
   "open": {
-    "mints": 38,
-    "firstBlockRate": 89.5
+    "mints": 39,
+    "firstBlockRate": 89.7
   },
   "method": "Each run deploys three test drops on Sepolia (ERC-721 and a SeaDrop token with a start time, an open ERC-1155) and mints each with the real app engine. A hit is a mint that succeeds on its first send in the first block that could include it."
 }
